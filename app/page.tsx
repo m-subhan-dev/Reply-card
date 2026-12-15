@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { BrandMark } from "./_components/brand-mark";
 import { HeroCard } from "./hero-card";
 
 const schedule = [
@@ -41,7 +42,7 @@ export default function Home() {
     <>
       <header className="mx-auto flex w-full max-w-6xl items-center justify-between px-6 py-5">
         <Link href="/" className="flex items-center gap-2 text-xl font-bold tracking-tight">
-          <span aria-hidden className="grid size-7 place-items-center rounded-[3px] border-2 border-dashed border-stamp text-sm text-stamp">R</span>
+          <BrandMark size={28} />
           Replycard
         </Link>
         <nav aria-label="Main" className="flex items-center gap-5 text-sm font-medium">
@@ -192,7 +193,10 @@ export default function Home() {
       </main>
 
       <footer className="mx-auto flex w-full max-w-6xl justify-between px-6 py-8 text-sm text-muted">
-        <span>Replycard</span>
+        <Link href="/" className="inline-flex items-center gap-2 font-semibold text-ink">
+          <BrandMark size={24} />
+          Replycard
+        </Link>
         <Link href="/login" className="hover:underline">Host log in</Link>
       </footer>
     </>

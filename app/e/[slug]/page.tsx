@@ -7,6 +7,7 @@ import { rsvpState } from "@/lib/rsvp-status";
 import { cookies } from "next/headers";
 import { rsvpCookie } from "@/lib/rsvp";
 import { getRsvpForEdit } from "@/lib/db/rsvp";
+import { BrandMark } from "@/app/_components/brand-mark";
 import { Countdown } from "./countdown";
 import { RsvpForm, type RsvpInitial } from "./rsvp-form";
 
@@ -142,7 +143,10 @@ export default async function MicrositePage({ params, searchParams }: PageProps<
 
       <footer className="border-t border-site-fg/10 px-6 py-8 text-center text-sm text-site-muted">
         {e.title} · {fmtDate(e.starts_at, tz)}
-        <p className="mt-1">Invitation made with Replycard</p>
+        <p className="mt-1 inline-flex items-center gap-1">
+          <BrandMark size={16} />
+          Invitation made with Replycard
+        </p>
       </footer>
     </div>
   );

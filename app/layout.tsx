@@ -9,6 +9,7 @@ export const metadata: Metadata = {
   title: "Replycard: an invitation page that collects your RSVPs",
   description:
     "Give every event its own invitation page with a countdown, schedule and venue. Guests reply from a link. You watch the answers arrive.",
+  icons: { icon: "/replycard.svg" },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
